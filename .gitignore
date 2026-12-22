@@ -1,0 +1,27 @@
+# Encrypted / recovered personal data — NEVER commit
+encrypted/
+encrypted.zip
+recovered/
+RecoveredAll*/
+decrypted
+temp_word_backups/
+*.DiD2KP0dE
+*.README.txt
+~$*
+~WRL*.tmp
+
+# Logs & reports (may contain local file paths/names)
+*.log
+*.csv
+.recovery_state.json
+.scratch/
+verification_report.json
+
+# Cloned upstream repos & compiled binaries
+lockbit-rescue-v2/
+_stream-reuse/
+_stream-reuse.bak/
+stream-reuse
+*.o
+*.a
+*:Zone.Identifier
